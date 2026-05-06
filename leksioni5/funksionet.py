@@ -38,12 +38,13 @@ siperfaqja(5, 10)
 
 
 #--Shembull: Printo emrin e perdoruesit
-emri = input("Vendos emrin tend: ")
+emri = input("Vendos emrin tend: ")#I kerkojme emrin userit
 
+#Krijojme funksionin
 def printoEmrin(emri):
     print(f"Emri juaj eshte {emri}")
 
-printoEmrin(emri)
+printoEmrin(emri)#Thirrur funksionin
 
 
 
